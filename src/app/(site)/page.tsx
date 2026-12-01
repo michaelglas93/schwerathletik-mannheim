@@ -184,7 +184,7 @@ export default async function HomePage() {
             </h2>
             <p className="prose-club mt-5">
               Anfänger sind ausdrücklich willkommen. Probetrainings finden nur nach
-              Vereinbarung statt — schreib uns kurz, dann ist jemand vor Ort.
+              Vereinbarung statt — schreib uns kurz, dann ist jemand vor Ort und zeigt dir alles.
             </p>
           </div>
           <Button href="/mitglied-werden" className="shrink-0">
