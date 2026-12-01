@@ -76,8 +76,7 @@ export default async function TrainingsstaettePage() {
       <Section tone="surface">
         <SectionHeading
           eyebrow="Galerie"
-          title="Ein Blick in die Halle"
-          lead={`${gallery.length} Aufnahmen aus unserer Trainingsstätte.`}
+          title="Ein Blick in unsere Trainingsstätte"
         />
         <div className="mt-12">
           <Gallery images={gallery} />
