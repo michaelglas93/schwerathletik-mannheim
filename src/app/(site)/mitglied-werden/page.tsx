@@ -18,7 +18,7 @@ export default async function MitgliedWerdenPage() {
       title: "Probetraining vereinbaren",
       text:
         "Schreib der Abteilung, die dich interessiert. Probetrainings finden ausschließlich " +
-        "nach Vereinbarung statt, damit jemand vor Ort ist und dir die Übungen zeigt.",
+        "nach Vereinbarung statt, damit jemand vor Ort ist und dir alles zeigt.",
       action: { label: "Kraftdreikampf", href: "mailto:kdk@schwerathletik-mannheim.de" },
       action2: { label: "Gewichtheben", href: "mailto:gewichtheben@schwerathletik-mannheim.de" },
     },
